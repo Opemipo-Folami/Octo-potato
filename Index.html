@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Task List</title>
+    <link rel="shortcut icon" href="./Tasklist.svg" type="image/x-icon" />
+    <link rel="stylesheet" href="form2.css" />
+  </head>
+  <body>
+    <div class="form-widget">
+      <h2>Simple Task Widget</h2>
+      <br />
+      <label for="task-name"
+        ><span>TASK :</span>
+        <input type="text" id="task-name" name="taskname" />
+      </label>
+
+      <label for="task-date"
+        ><span> DATE/TIME : </span>
+        <input type="date" id="task-date" name="date" />
+        <input type="time" name="time" id="task-time" />
+      </label>
+
+      <label for="taskcategory"
+        ><span>CATEGORY :</span>
+        <select name="task-category" id="taskcategory">
+          <option value="None">None</option>
+          <option value="chores">Chores</option>
+          <option value="maintenance">Maintenance</option>
+          <option value="fitness">Fitness</option>
+          <option value="personal">Personal Goals</option>
+        </select>
+      </label>
+
+      <label for="calendartype"
+        ><span>CALENDAR :</span>
+        <select name="calendar" id="calendartype">
+          \
+          <option value="None">None</option>
+          <option value="academic">Academic Calendar</option>
+          <option value="personal">Personal Calendar</option>
+          <option value="work">Work Calendar</option>
+          <option value="holiday">Holiday Calendar</option>
+        </select>
+      </label>
+
+      <label for="priority"
+        ><span>PRIORITY :</span>
+        <select name="priority" id="priority">
+          <option value="none"></option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+          <option value="crucial">Urgent</option>
+        </select>
+      </label>
+
+      <label for="risk-level"
+        ><span>RISK LEVEL :</span>
+        <select name="risk" id="risk-level">
+          <option value="none"></option>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+          <option value="crucial">Urgent</option>
+        </select>
+      </label>
+
+      <label for="reminders"
+        ><span>REMINDERS :</span>
+        <input type="text" name="reminders" id="reminders" />
+      </label>
+      <hr />
+      <p class="footer-row">
+        Set More Task Options <button type="button">ADD Task</button>
+      </p>
+
+      <footer>
+        <p>&copy: 2026 OpemipoFolami. All Rights Reserved</p>
+      </footer>
+    </div>
+  </body>
+</html>
